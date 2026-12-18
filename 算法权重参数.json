@@ -1,0 +1,16 @@
+{
+  "runtimeConfig": false,
+  "method": "handcrafted-rules",
+  "match": {
+    "weights": {"distance": 0.35, "availability": 0.25, "willingness": 0.2, "credit": 0.2},
+    "distance": {"scale": 1.35, "minMeters": 45, "penaltyPerMeter": 0.13, "floor": 15},
+    "availability": {"exact": 100, "overlap30min": 85, "near60min": 62, "other": 25},
+    "willingness": {"preferred": 100, "other": 58},
+    "maxPerRound": 3,
+    "demoFallbackRound": null, "maxAutoRounds": 5, "forceAcceptance": false,
+    "ordinaryReply": {"minCredit": 65, "minAvailability": 50, "hashModulus": 100, "orderedThresholds": [{"minScore":82,"minFeeCents":500,"below":68},{"minScore":72,"below":55},{"below":42}]}
+  },
+  "credit": {"base":60,"fulfillment":20,"positiveRating":15,"minPositiveStars":4,"perPartner":0.5,"maxPartnerBonus":5,"latePenalty":2,"perFraudTypePenalty":10,"defaultFulfillment":0.8,"defaultGoodReview":0.7},
+  "privacyDefaults": {"messagesPerMinute":3},
+  "escrowDefaults": {"singleCents":5000,"dailyCents":15000,"timeoutMinutes":15}
+}
