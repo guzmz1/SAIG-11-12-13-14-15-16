@@ -1,0 +1,28 @@
+{
+  "name": "tuntun-hub",
+  "version": "1.0.0",
+  "private": true,
+  "description": "武汉市青年卡 · 豚豚校园互助中枢（SAIG #12/#13/#14/#15/#16 统一联动平台）",
+  "scripts": {
+    "dev": "next dev --port 3013",
+    "build": "next build",
+    "start": "next start --port 3013",
+    "typecheck": "tsc --noEmit",
+    "test:escrow": "node --experimental-strip-types scripts/test-escrow.ts",
+    "test:all": "node --experimental-strip-types scripts/test-all.ts"
+  },
+  "dependencies": {
+    "lucide-react": "^0.511.0",
+    "next": "^15.3.2",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4.1.7",
+    "@types/node": "^22.15.18",
+    "@types/react": "^19.1.4",
+    "@types/react-dom": "^19.1.4",
+    "tailwindcss": "^4.1.7",
+    "typescript": "^5.8.3"
+  }
+}
